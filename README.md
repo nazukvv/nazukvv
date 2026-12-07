@@ -18,16 +18,26 @@
   - fixing hardware, networks and Wi-Fi as a freelance IT technician (MakeFixIt)
   - automating everything that has to happen more than twice
 <b>learning:</b>
+<<<<<<< HEAD
   - Kubernetes (preparing for CKA)
+=======
+  - Docker, Kubernetes (preparing for CKA)
+>>>>>>> cfd84c641ae68bc4f3776ff45b55e9c8c226fcac
   - Terraform, Ansible
   - Prometheus + Grafana
 <b>looking_for:</b> DevOps / Platform / Linux SysAdmin roles
 </pre>
 <h2>🛠️ Stack</h2>
 <p><b>Using in production</b></p>
+<<<<<<< HEAD
 <p><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,python,postgres,prisma,wordpress,docker,githubactions,linux&perline=13" alt="Production stack" /></p>
 <p><b>Learning now</b></p>
 <p><img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,cloudflare,prometheus,grafana,bash&perline=12" alt="Learning stack" /></p>
+=======
+<p><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,python,postgres,prisma,wordpress,githubactions,linux&perline=12" alt="Production stack" /></p>
+<p><b>Learning now</b></p>
+<p><img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,nginx,prometheus,grafana,bash&perline=12" alt="Learning stack" /></p>
+>>>>>>> cfd84c641ae68bc4f3776ff45b55e9c8c226fcac
 <h2>🚀 Featured projects</h2>
 <table>
   <tr>
@@ -49,9 +59,15 @@
         <li>3 languages, lead form with photo uploads, moderated reviews, admin panel</li>
         <li>Anti-spam: honeypot, Cloudflare Turnstile, rate limiting</li>
         <li>Storage layer abstracted for a move from disk to S3 / R2</li>
+<<<<<<< HEAD
         <li>Multi-stage Docker image, CI with lint/typecheck/tests, Trivy scan, publish to GHCR</li>
       </ul>
       <p><code>Next.js 16</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code> <code>GitHub Actions</code></p>
+=======
+        <li>Migrations applied on deploy, auto-deploy on push</li>
+      </ul>
+      <p><code>Next.js 16</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Auth.js</code></p>
+>>>>>>> cfd84c641ae68bc4f3776ff45b55e9c8c226fcac
     </td>
   </tr>
   <tr>
@@ -68,12 +84,20 @@
   </tr>
 </table>
 <h2>🧭 Roadmap</h2>
+<<<<<<< HEAD
 
 <p>
 ✅ Ship production sites for real clients<br />
 ✅ Automate recurring work with CI/CD pipelines<br />
 ✅ Containerize <a href="https://github.com/nazukvv/makefixit-next">makefixit-next</a>: multi-stage Docker, CI, Trivy scan, GHCR<br />
 ⬜ Homelab as code in <a href="https://github.com/nazukvv/infra">infra</a>: Terraform + Ansible, Cloudflare Tunnel<br />
+=======
+<p>
+✅ Ship production sites for real clients<br />
+✅ Automate recurring work with CI/CD pipelines<br />
+⬜ Containerize all projects (Docker, multi-stage builds)<br />
+⬜ Own infrastructure: VPS via Terraform + Ansible, Traefik, HTTPS<br />
+>>>>>>> cfd84c641ae68bc4f3776ff45b55e9c8c226fcac
 ⬜ Monitoring &amp; alerting: Prometheus, Grafana, Uptime Kuma<br />
 ⬜ <b>CKA</b> — Certified Kubernetes Administrator
 </p>
